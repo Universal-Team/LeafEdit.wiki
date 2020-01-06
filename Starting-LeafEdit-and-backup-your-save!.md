@@ -14,4 +14,4 @@
 # Information
 **congrats! You just created a backup of your ACNL save and you can use the Editor now!**
 
-**The next step will be: `Using the Editor!`**
+**The next step will be: [Using the Editor!](https://github.com/Universal-Team/LeafEdit/wiki/Using-the-Editor!)**
