@@ -33,4 +33,4 @@ Or just download the cia directly from [here](https://github.com/Universal-Team/
 
 **Now you should be prepared for LeafEdit!**
 
-Let's go to the next step by: [Starting LeafEdit and backup your save!](https://github.com/Universal-Team/LeafEdit/wiki/Starting-LeafEdit-and-backup-your-save!)**
+**Let's go to the next step by: [Starting LeafEdit and backup your save!](https://github.com/Universal-Team/LeafEdit/wiki/Starting-LeafEdit-and-backup-your-save!)**
