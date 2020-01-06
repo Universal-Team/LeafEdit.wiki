@@ -112,4 +112,4 @@
 
 3.) A Popup appears and ask you, if you like to save. Press `A` or `B`, depending on your choice.
 
-**Congrats! You edited your save and saved it afterward. The next step is: `Restore the edited Save!`**
+**Congrats! You edited your save and saved it afterward. The next step is: [Restore the edited Save](https://github.com/Universal-Team/LeafEdit/wiki/Restore-the-edited-Save!)**
