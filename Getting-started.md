@@ -9,7 +9,7 @@
 Or just download the cia directly from [here](https://github.com/Universal-Team/Universal-Updater/releases/download/v2.2.1/Universal-Updater.cia).
 
 
-2.) Open Universal-Updater. If this is your first start, I recommend you to go to `Scripts`-> `ScriptBrowse` and search for the `LeafEdit` Script and press <A>.
+2.) Open Universal-Updater. If this is your first start, I recommend you to go to `Scripts`-> `ScriptBrowse` and search for the `LeafEdit` Script and press `A`.
 
 3.) After it, go back to `Scripts Submenu` -> `Script list` and select the `LeafEdit` Script.
 
