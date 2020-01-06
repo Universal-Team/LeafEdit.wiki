@@ -83,7 +83,7 @@
 
 **That's currently all, what we have to show for you in the Villager Section. More things will follow though!**
 
-# The Misc Section
+# The Misc Editor Section
 **You can currently edit the following things there:**
 * Acres **Use at your own risk though, because this can break saves very easilly! To use it, edit your `Settings.json` and set `Debug` to `true`.**
 
