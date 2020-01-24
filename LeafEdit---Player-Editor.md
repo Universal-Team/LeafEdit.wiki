@@ -71,6 +71,6 @@ Here you can see your current Pattern.
 
 ![Pattern](https://cdn.discordapp.com/attachments/652578750680006659/670363609796182019/unknown.png)
 
-**That's currently everything, the Player Editor has to show.**
+**That's currently everything, what the Player Editor has to show.**
 
 You can go back to the Editor page [here](https://github.com/Universal-Team/LeafEdit/wiki/Using-the-Editor!).
