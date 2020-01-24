@@ -1,1 +1,1 @@
-## You need help? Then don't be shy to join our discord [here](https://discord.gg/KDJCfGF) and ask for help in #leafedit!
+Need help? Then don't be shy to join our discord [here](https://discord.gg/KDJCfGF) and ask for help in #leafedit!
