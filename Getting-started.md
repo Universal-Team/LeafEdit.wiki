@@ -4,9 +4,9 @@
 
 1.) Get Universal-Updater's latest Release, you would just need to scan this QR Code with FBI.
 
-![](https://cdn.discordapp.com/attachments/576729696612646922/663707789499170816/qr-code.png)
+![](https://github.com/Universal-Team/extras/blob/master/builds/Universal-Updater/Universal-Updater-release.png)
 
-Or just download the cia directly from [here](https://github.com/Universal-Team/Universal-Updater/releases/download/v2.2.1/Universal-Updater.cia).
+Or just download the cia directly from [here](https://github.com/Universal-Team/Universal-Updater/releases).
 
 
 2.) Open Universal-Updater. If this is your first start, We recommend you to go to `Scripts`-> `ScriptBrowse` and search for the `LeafEdit` Script and press `A`.
