@@ -1,61 +1,40 @@
 # Villager Viewer
 When you Access this screen first time, you will see this screen:
 
-![VillagerViewer](https://cdn.discordapp.com/attachments/652578750680006659/670373321254240277/unknown.png)
+![VillagerViewer](https://cdn.discordapp.com/attachments/683167896192811042/751874288356819024/00018.png)
 
-You can Navigate with the shoulder Buttons [L/R] through all Villagers. (From Villager 1 until Villager 10.)
-
-If you press `X`, You can basically see every Villager and it's ID. You can even search for a Villager ID!
-
-![VillagerViewer2](https://cdn.discordapp.com/attachments/652578750680006659/670374090699177985/unknown.png)
+You can tab on one of the available villagers, to open the Villager Editor screen.
 
 Press...
-- `D-Pad Up`, to go to the previous Villager. [-1]
-- `D-Pad Down` to go to the next Villager. [+1]
-- `D-Pad Left` to go 10 Villagers down. [-10].
-- `D-Pad Right` to go 10 Villagers up. [+10]
-- `B` to go back to the Villager Viewer.
-- `Search Icon` to search for a Villager ID.
+- `Shoulder Button R`, to go to the next villager from the Villager Viewer list.
+- `Shoulder Button L`, to go to the previous villager from the Villager Viewer list.
+
 
 # Villager Editor
-When you pressed `A` to a Villager from the Villager Viewer, you will see this screen:
+When you tapped or pressed `A` to a Villager from the Villager Viewer, you will see this screen:
 
-![VillagerSubmenu](https://cdn.discordapp.com/attachments/652578750680006659/670375022061289472/unknown.png)
+![VillagerSubmenu](https://cdn.discordapp.com/attachments/683167896192811042/751874267058274304/00019.png)
 
 You can see:
 - Name of the selected Villager.
 - ID of the selected Villager.
-- Status of the selected Villager. [Boxed -> Will move the next day.]
-
-By pressing on `Status`, you can change the Status to `boxed` or `Unboxed`.
 
 # Replace
 When you press on `Replace`, you will see this screen:
 
-![PlayerEditor](https://cdn.discordapp.com/attachments/652578750680006659/670375754714054656/unknown.png)
+![Villager-List](https://cdn.discordapp.com/attachments/683167896192811042/751874325187133550/00021.png)
 
-If you press on `manually`, you can enter a Villager ID.
+Here you can replace the Villager species.
 
-If you press `selecting`, you will see this screen:
+# Personality
+Here you can select a personality from a list.
 
-![Selecting](https://cdn.discordapp.com/attachments/652578750680006659/670376290154577943/unknown.png)
+# Items
+Here you can see all Items from the villagers and edit them.
 
-You can select a villager group there. Navigate with the D-Pad and switch pages with the shoulder button `L/R`.
+![Items](https://cdn.discordapp.com/attachments/683167896192811042/751874319067643974/00020.png)
 
-When you press `A` on a group, you can see this:
-
-![Select](https://cdn.discordapp.com/attachments/652578750680006659/670376867898982420/unknown.png)
-
-Here you can choose the Villager from the specific Villager Group.
-
-Press...
-- `D-Pad Right` to go to the next Villager. [+1]
-- `D-Pad Left` to go to the previous Villager. [-1]
-- `A` to select the Villager.
-- `B` to go back to the Villager Group selection.
-
-When you selected a Villager, you will be asked, if you want to replace the Villager, just confirm and you will be redirected to the Villager Editor Sub Menu.
 
 **That's currently everything, what the Villager Editor has to show.**
 
-You can go back to the Editor page [here](https://github.com/Universal-Team/LeafEdit/wiki/Using-the-Editor!).
+You can go back to the Load a save page [here](https://github.com/Universal-Team/LeafEdit/wiki/Loading-A-Save).
