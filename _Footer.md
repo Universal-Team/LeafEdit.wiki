@@ -1,1 +1,1 @@
-Need help? Then don't be shy to join our discord [here](https://discord.gg/KDJCfGF) and ask for help in #leafedit!
+You need help on something, which is not explained at the wiki there? Then join our discord server [here](https://discord.gg/KDJCfGF) and ask for help in `#leafedit-wildedit`.
