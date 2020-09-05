@@ -23,7 +23,7 @@ When you selected `Player`, you'll see the following screen:
 Here you can basically edit stuff like:
 - Bells of the Wallet.
 - Bells of the Bank.
-- Amount of the Medals. (New Leaf only)
+- Amount of the Island Medals. (New Leaf only)
 - Amount of the Meow-Coupons. (Welcome amiibo only)
 
 Just select your wanted option and it'll open the 3DS System keyboard, to enter your input.
@@ -55,12 +55,18 @@ Here you can edit:
 - Island box. (New Leaf only)
 - Storage. (Welcome amiibo only)
 
+![Pocket Menu](https://cdn.discordapp.com/attachments/683167896192811042/751886989896187904/00013.png)
+![Item-List](https://cdn.discordapp.com/attachments/683167896192811042/751887032472567948/00017.png)
 
 # Pattern
-Here you can see your current Pattern.
+Here you can see and edit your current Pattern.
 
-![Pattern](https://cdn.discordapp.com/attachments/652578750680006659/670363609796182019/unknown.png)
+![Pattern](https://cdn.discordapp.com/attachments/683167896192811042/751886991896870922/00014.png)
 
-**That's currently everything, what the Player Editor has to show.**
+Just click on a pattern and it will open the Pattern Editor. For more, look [here](https://github.com/Universal-Team/LeafEdit/wiki/LeafEdit-Pattern-Editor).
 
-You can go back to the Editor page [here](https://github.com/Universal-Team/LeafEdit/wiki/Using-the-Editor!).
+After you go back from Pattern Editing, press `SELECT` to refresh your pattern images.
+
+**That's all what the Player Editor has available right now.**
+
+You can go back to the Load a save page [here](https://github.com/Universal-Team/LeafEdit/wiki/Loading-A-Save).
