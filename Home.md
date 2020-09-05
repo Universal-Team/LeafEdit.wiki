@@ -2,7 +2,7 @@
 
 # Welcome to the Wiki from LeafEdit.
 
-### LeafEdit is an Animal Crossing: New Leaf Save Manager & Save Editor directly for the Nintendo 3DS!
+### LeafEdit is an Animal Crossing: New Leaf & Wild World Save Manager & Save Editor directly for the Nintendo 3DS!
 
 ### LeafEdit *ONLY* works on Custom Firmware, that means, you need to have a Custom Firmware to use this. You can install a Custom Firmware by following [this](https://3ds.hacks.guide/).
 
