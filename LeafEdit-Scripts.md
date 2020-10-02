@@ -4,7 +4,7 @@ There is something, which isn't implemented inside LeafEdit yet but you know the
 
 Scripts can do the following stuff...
 ```
-- Edit bytes of your Save. (supported: uint8_t, uint16_t, uint32_t, EncryptedInt32, for loop writes of the same byte)
+- Edit bytes of your Save. (supported: uint8_t, uint16_t, uint32_t, EncryptedInt32, for loop writes of the same uint8_t value)
 - Dump & Inject specific parts from / into your savefile.
 ```
 
@@ -23,10 +23,15 @@ You will need the following part on *every* script:
 Here are explanations about each thing:
 ```
 - "scriptInfo" specifies that it's the script's info section. It includes informations about the script itself.
+
 - "title" is the title of the script. It will be displayed on the top bar of LeafEdit.
+
 - "author" is the name of the creator(s) from the script.
+
 - "description" is a little description about what the script does for other people.
+
 - "version" is the version which LeafEdit uses to detect, if the script is compatible. It is 1 as of v0.2.1.
+
 - "revision" is the revision of the script, when created, set it to 1. Increase it, whenever a change has been made.
 ```
 
@@ -44,10 +49,15 @@ The script would be invalid in that case though, because it does not include any
 Here are explanations about each thing:
 ```
 - "scriptContent" is what we need, to say.. AHA! here begin our entries.
+
 - "info" is needed to say.. AHA! here begin's our info part for the first entry.
+
 - "title" is the title about the entry. Name it like "My Test Entry" or something like that.
+
 - "description" is the small description about the entry.
+
 - "savetypes" NEEDS to be an ARRAY, it can look like the following above. More about it in the "savetypes" section later below.
+
 - "regions" NEEDS to be an ARRAY as well, it can look like the following above. It is only needed, when the entry is for Wild World.
 ```
 
@@ -65,7 +75,9 @@ But that's not an invalid script either! That's what you need as well:
 Here are explanations about each thing:
 ```
 - "script" is what we need to say.. AHA! here starts our actual script.
+
 - "type" tells LeafEdit, which function it should use.
+
 The following part does depend on the script function. Those are the parameters, which are needed to properly tell LeafEdit, what to use for the script. More about each function more below later!
 ```
 
@@ -208,7 +220,7 @@ EncryptedInt32 is the value format for New Leaf and Welcome Amiibo. It is basica
 
 ### WriteBit
 ```
-Write a bit.
+Write a bit to your savefile.
 
 "type": "WriteBit",
 "offset": "0x200", // The offset where to write to.
@@ -220,7 +232,7 @@ Write a bit.
 NOTE: This feature is not included in the latest LeafEdit release v0.2.1.
 
 ```
-Dump a specific location and size from the save to a file.
+Dump a specific location and size from the savefile to a file.
 
 "type": "DumpFile",
 "offset": "0x200", // The start offset where to dump from.
@@ -232,7 +244,7 @@ Dump a specific location and size from the save to a file.
 NOTE: This feature is not included in the latest LeafEdit release v0.2.1.
 
 ```
-Inject a file to the save.
+Inject a file's raw data to the savefile.
 
 "type": "InjectFile",
 "offset": "0x200", // The start offset where to write the dumped file to.
